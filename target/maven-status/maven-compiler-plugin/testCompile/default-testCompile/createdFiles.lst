@@ -1,0 +1,5 @@
+StepDefinitions\StepDefinitions.class
+StepDefinitions\RegistrationStepDefinitions.class
+TestRunner\RegistrationTestRunner.class
+TestRunner\MyTestRunner.class
+Hooks\Hooks.class
